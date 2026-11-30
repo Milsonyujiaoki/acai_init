@@ -1,7 +1,7 @@
 import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
 import { useState, useMemo } from 'react';
 import { ProductCard } from './ProductCard';
-import { Product } from '@/App';
+import { Product } from '../App';
 const mockProducts = [
     {
         id: '1',
